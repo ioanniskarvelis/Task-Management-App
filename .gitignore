@@ -1,0 +1,33 @@
+# Maven / Gradle
+/target/
+/build/
+!gradle/wrapper/
+
+# IDEs
+/.project
+/.classpath
+/.settings/
+/.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Java
+*.class
+
+# JavaFX runtime artifacts
+hs_err_pid*
+
+# Local data files created by app
+/tasks.json
+/user_profiles.json
+
+# OneDrive temporary files
+~$*
